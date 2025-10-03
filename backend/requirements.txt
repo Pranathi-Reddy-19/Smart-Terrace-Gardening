@@ -1,0 +1,41 @@
+flask
+flask-cors
+requests
+
+# backend/requirements.txt
+# Python dependencies for Smart Terrace Gardening AI Agent System
+
+# Flask and Web Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+
+# AI/ML Libraries
+torch==2.1.0
+torchvision==0.16.0
+opencv-python==4.8.1.78
+Pillow==10.1.0
+numpy==1.24.3
+scikit-learn==1.3.2
+
+# Data Processing
+pandas==2.1.3
+python-dateutil==2.8.2
+
+# Image Processing
+opencv-contrib-python==4.8.1.78
+
+# API and External Services
+requests==2.31.0
+
+# Utilities
+python-dotenv==1.0.0
+
+# Optional: Advanced AI capabilities
+# transformers==4.35.0  # For NLP capabilities
+# openai==1.3.0  # For GPT integration
+
+# Development
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
